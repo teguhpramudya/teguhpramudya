@@ -9,8 +9,8 @@
 <p>
   <img src="https://img.shields.io/badge/Based_in-Indonesia-1f2937?style=flat-square" alt="Location" />
   <img src="https://img.shields.io/badge/Focus-Full--Stack_%26_Embedded-2563eb?style=flat-square" alt="Focus" />
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-@YOUR__USERNAME-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/teguhpramudya">
+    <img src="https://img.shields.io/badge/GitHub-@teguhpramudya-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
@@ -127,7 +127,7 @@ Engineering student passionate about building practical technology from high-lev
 
 Always open to collaborating, exchanging ideas, or talking software and hardware engineering.
 
-[![GitHub](https://img.shields.io/badge/GitHub-@YOUR__USERNAME-1f2937?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-@teguhpramudya-1f2937?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
 <!-- Hapus komentar di bawah ini jika ingin menambahkan LinkedIn atau Email -->
 <!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN) -->
 <!-- [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:you@example.com) -->
