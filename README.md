@@ -70,19 +70,19 @@ Engineering student passionate about building practical technology from high-lev
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/YOUR_USERNAME/REPO_NAME">SakuKampus</a></h4>
-      <p>Personal finance app built for students to track allowances, daily expenses, and savings goals.</p>
+      <h4><a href="https://github.com/teguhpramudya/sundaytable-demo">Sunday Table</a></h4>
+      <p>Custom web development project pairing a modern frontend layer.</p>
       <p><code>JavaScript</code> <code>Vite</code> <code>Supabase</code> <code>PostgreSQL</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/YOUR_USERNAME/REPO_NAME">Lelangit Eco Cabin</a></h4>
+      <h4><a href="https://github.com/teguhpramudya/lelangit-eco-cabin">Lelangit Eco Cabin</a></h4>
       <p>Eco-luxury landing page emphasizing modern layout, visual storytelling, and smooth user experience.</p>
       <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4><a href="https://github.com/YOUR_USERNAME/REPO_NAME">Genius Bistro</a></h4>
+      <h4><a href="https://github.com/teguhpramudya/genius-bistro">Genius Bistro</a></h4>
       <p>Custom web development project pairing a modern frontend layer with an existing WordPress backend.</p>
       <p><code>Frontend</code> <code>WordPress</code></p>
     </td>
@@ -99,14 +99,14 @@ Engineering student passionate about building practical technology from high-lev
       <p><code>GPIO</code> <code>EXTI</code> <code>NVIC</code> <code>PWM</code> <code>ADC</code> <code>Timers</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/YOUR_USERNAME/REPO_NAME">Multi-Channel PWM Controller — FPGA</a></h4>
+      <h4><a href="https://github.com/teguhpramudya/apsisdig-pwm-channel-gate">Multi-Channel PWM Controller — FPGA</a></h4>
       <p>Verilog HDL design with <b>3 independent PWM channels</b> controlled via <b>UART (9600 baud)</b> to drive LEDs, a buzzer, and a servo motor.</p>
       <p><code>Verilog HDL</code> <code>UART</code> <code>PWM</code> <code>FPGA</code></p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4><a href="https://github.com/YOUR_USERNAME/REPO_NAME">Dual DC Motor Speed Stabilization — Discrete PID</a></h4>
+      <h4><a href="https://github.com/teguhpramudya/tubes-PIDmotorlistrik">Dual DC Motor Speed Stabilization — Discrete PID</a></h4>
       <p>Robotic car implementing discrete PID control with rotary encoder feedback to stabilize dual DC motor speeds.</p>
       <p><code>Arduino Uno</code> <code>TB6612FNG</code> <code>Rotary Encoders</code> <code>Discrete PID</code></p>
     </td>
